@@ -163,7 +163,7 @@
                 <img src="./assets/img/card 13.webp" class="card-img" alt="">
                 <div class="card-body">
                     <h2 class="name">The Office</h2>
-                    <h6 class="des">Lorem Office dolor sit consectetur elit.</h6>
+                    <h6 class="des">Lorem Office golor sit consectetur elit.</h6>
                     <button class="watchlist-btn">add to watchlist</button>
                 </div>
             </div>
